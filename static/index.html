@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Dev Copilot - Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Local Dev Copilot</h1>
+            <div class="session-info">
+                <span id="current-session">Nenhuma sessão ativa</span>
+                <button id="new-session-btn">Nova Sessão</button>
+            </div>
+        </header>
+
+        <div class="chat-container">
+            <div id="chat-messages" class="chat-messages">
+                <div class="welcome-message">
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            <strong>Local Dev Copilot:</strong> Olá! Sou seu assistente de desenvolvimento local.
+                            Posso ajudar com programação, análise de código, e muito mais.
+                            Vamos começar uma conversa?
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-container">
+                <div class="input-group">
+                    <select id="task-type" class="task-select">
+                        <option value="chat">Chat Geral</option>
+                        <option value="code">Programação</option>
+                        <option value="analysis">Análise</option>
+                        <option value="planning">Planejamento</option>
+                    </select>
+                    <input type="text" id="message-input" placeholder="Digite sua mensagem..." class="message-input">
+                    <button id="send-btn" class="send-btn">Enviar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="chat.js"></script>
+</body>
+</html>
